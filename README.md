@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Szymon 👋
 
-<!--
-**Scarlet002/Scarlet002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BEng Computer Science student at UBB focused on **C/C++**, **systems programming**, and **embedded software**. I care about writing clean, predictable code backed by solid engineering practices — automated tests, CI/CD, static analysis, and sanitizers.
 
-Here are some ideas to get you started:
+Currently exploring bare-metal development (**STM32 / ESP32**) alongside Modern **C++23**, supported by Linux and networking fundamentals (CCNA R&S).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Tech Stack & Tools
+
+- **Languages:** C, C++23, Bash
+- **Embedded & Systems:** STM32, ESP32, Linux, Multithreading, Bare-metal basics
+- **Build, Testing & Quality:** CMake, Google Test, GitHub Actions (CI/CD), Sanitizers, Static Analysis
+- **Networking & Tools:** TCP/IP, Git, SFML, JSON (`nlohmann/json`)
+
+---
+
+### 📌 Featured Project
+
+- **[Ruletka](https://github.com/Scarlet002/Ruletka)** — A turn-based game inspired by *Buckshot Roulette*, built in **C++23** with SFML. Focused on layered architecture, multithreading, automated testing, sanitizers, and CI/CD pipelines.
+
+---
+
+### 🧪 About Other Repositories
+
+My pinned projects represent my main focus in C/C++, systems, and embedded engineering. Other public repositories (including prototypes in C#, TypeScript, or JavaScript) are mostly older experiments, coursework, or AI-assisted sandboxes kept for reference.
+
+---
+
+### 📫 Reach me
+
+- **LinkedIn:** [linkedin.com/in/szymon-emil-talik](https://www.linkedin.com/in/szymon-emil-talik)
+- **Location:** Żywiec / Bielsko-Biała, Poland *(open to internships & junior roles)*
