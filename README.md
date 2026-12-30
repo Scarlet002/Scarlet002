@@ -1,27 +1,14 @@
-# Hello there 👋
+### Hi, I'm Szymon 👋
 
-BEng Computer Science student at UBB focused on **C/C++**, **systems programming**, and **embedded software**.
+BEng Computer Science student at UBB focused on **C/C++**, systems programming, clean architecture, and developer tooling.  
+I care about readable, predictable code backed by automated tests, CI/CD, static analysis, and sanitizers.
 
-I care about writing clean, predictable code backed by solid engineering practices: automated tests, CI/CD, static analysis, and sanitizers.
+- 🔧 **Core stack:** C, C++23, Python
+- 🛠️ **Tooling:** Clang/LLVM (`clang-cl`), CMake, Ninja, `vcpkg`, GoogleTest
+- 🌱 **Currently exploring:** bare-metal embedded basics (STM32 / ESP32) alongside Modern C++23
 
-Currently exploring bare-metal development (**STM32 / ESP32**) alongside Modern **C++23**.
+### Featured Project
+- **[one-last-gamble](https://github.com/Scarlet002/one-last-gamble)** - Turn-based game inspired by *Buckshot Roulette*, built in C++23 with SFML. Used to practice layered architecture, multithreading, `vcpkg` + CMake workflows, GoogleTest, sanitizers, static analysis, and CI.
 
----
-
-### 🔧 Tech Stack & Tools
-
-- C, C++, Python
-- Clang/LLVM, CMake, vcpkg
-
----
-
-### 📌 Featured Project
-
-**[Ruletka](https://github.com/Scarlet002/Ruletka)**
-My first large C++ project and main learning playground, built as a turn-based game inspired by *Buckshot Roulette* (**C++23**, SFML). Used it to practice layered architecture, multithreading, CMake, vcpkg, automated tests, sanitizers, static analysis, and CI/CD pipelines.
-
----
-
-### 🧪 About Other Repositories
-
-My pinned projects represent my main focus. Other public repositories (including prototypes in C#, TypeScript, or JavaScript) are mostly older experiments, coursework, or AI-assisted sandboxes kept for reference.
+### Other Repositories
+My pinned repository reflects my main focus. Other public repositories (including prototypes in C#, TypeScript, or JavaScript, as well as coursework or AI-assisted sandboxes) are kept for reference.
